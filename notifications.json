@@ -2,24 +2,7 @@
   "notifications":
 [
   {
-      "id": "NovoMod1111",
-      "mode": "alert",
-      "title": {
-        "pt-BR": "Novo Mod a Caminho",
-        "en-US": "New mod is coming",
-        "es-ES": "Nuevo Mod a Camino"
-      },
-      "message": {
-        "pt-BR": "O mod Vs Allan Lançou, veja ele agora mesmo",
-        "en-US": "This notification only shows in the bell menu with the red dot.",
-        "es-ES": "Esta notificacion solo aparece en el menu con el punto rojo."
-      },
-      "date": "2026-11-28",
-      "actionType": "mod",
-      "actionValue": "745828"
-    },
-    {
-      "id": "NovoMod11",
+      "id": "Novo mod 11",
       "mode": "secret",
       "title": {
         "pt-BR": "Novidade silenciosa1",
@@ -27,183 +10,13 @@
         "es-ES": "Novedad silenciosa1"
       },
       "message": {
-        "pt-BR": "Essa notificacao so aparece no menu do sininho com o pontinho vermelho.",
+        "pt-BR": "Essa notificacao so aparece no menu do sininho com o pontinho vermelhoEssa notificacao so aparece no menu do sininho com o pontinho vermelho.Essa notificacao so aparece no menu do sininho com o pontinho vermelho.Essa notificacao so aparece no menu do sininho com o pontinho vermelho..",
         "en-US": "This notification only shows in the bell menu with the red dot.",
         "es-ES": "Esta notificacion solo aparece en el menu con el punto rojo."
       },
       "date": "2026-11-28",
       "actionType": "mod",
       "actionValue": "653229"
-    },
-    {
-      "id": "modnovo",
-      "mode": "alert",
-      "title": {
-        "pt-BR": "Novidade silenciosa",
-        "en-US": "Silent update",
-        "es-ES": "Novedad silenciosa"
-      },
-      "message": {
-        "pt-BR": "Essa notificacao so aparece no menu do sininho com o pontinho vermelho.",
-        "en-US": "This notification only shows in the bell menu with the red dot.",
-        "es-ES": "Esta notificacion solo aparece en el menu con el punto rojo."
-      },
-      "date": "2026-11-28",
-      "actionType": "mod",
-      "actionValue": "741520"
-    },
-    {
-      "id": "secreta_teste_01121",
-      "mode": "secret",
-      "title": {
-        "pt-BR": "Novidade silenciosa",
-        "en-US": "Silent update",
-        "es-ES": "Novedad silenciosa"
-      },
-      "message": {
-        "pt-BR": "Essa notificacao so aparece no menu do sininho com o pontinho vermelho.",
-        "en-US": "This notification only shows in the bell menu with the red dot.",
-        "es-ES": "Esta notificacion solo aparece en el menu con el punto rojo."
-      },
-      "date": "2026-11-27",
-      "actionType": "mod",
-      "actionValue": "741520"
-    },
-    {
-      "id": "secreta_teste_01311",
-      "mode": "secret",
-      "title": {
-        "pt-BR": "Novidade silenciosa",
-        "en-US": "Silent update",
-        "es-ES": "Novedad silenciosa"
-      },
-      "message": {
-        "pt-BR": "Essa notificacao so aparece no menu do sininho com o pontinho vermelho.",
-        "en-US": "This notification only shows in the bell menu with the red dot.",
-        "es-ES": "Esta notificacion solo aparece en el menu con el punto rojo."
-      },
-      "date": "2026-11-27",
-      "actionType": "mod",
-      "actionValue": "741520"
-    },
-    {
-      "id": "secreta_teste_40111",
-      "mode": "secret",
-      "title": {
-        "pt-BR": "Novidade silenciosa",
-        "en-US": "Silent update",
-        "es-ES": "Novedad silenciosa"
-      },
-      "message": {
-        "pt-BR": "Essa notificacao so aparece no menu do sininho com o pontinho vermelho.",
-        "en-US": "This notification only shows in the bell menu with the red dot.",
-        "es-ES": "Esta notificacion solo aparece en el menu con el punto rojo."
-      },
-      "date": "2026-11-27",
-      "actionType": "mod",
-      "actionValue": "741520"
-    },
-    {
-      "id": "secreta_teste_01511",
-      "mode": "secret",
-      "title": {
-        "pt-BR": "Novidade silenciosa",
-        "en-US": "Silent update",
-        "es-ES": "Novedad silenciosa"
-      },
-      "message": {
-        "pt-BR": "Essa notificacao so aparece no menu do sininho com o pontinho vermelho.",
-        "en-US": "This notification only shows in the bell menu with the red dot.",
-        "es-ES": "Esta notificacion solo aparece en el menu con el punto rojo."
-      },
-      "date": "2026-11-27",
-      "actionType": "mod",
-      "actionValue": "741520"
-    },
-    {
-      "id": "secreta_teste_01161",
-      "mode": "secret",
-      "title": {
-        "pt-BR": "Novidade silenciosa",
-        "en-US": "Silent update",
-        "es-ES": "Novedad silenciosa"
-      },
-      "message": {
-        "pt-BR": "Essa notificacao so aparece no menu do sininho com o pontinho vermelho.",
-        "en-US": "This notification only shows in the bell menu with the red dot.",
-        "es-ES": "Esta notificacion solo aparece en el menu con el punto rojo."
-      },
-      "date": "2026-11-27",
-      "actionType": "mod",
-      "actionValue": "741520"
-    },
-    {
-      "id": "secreta_teste_011661",
-      "mode": "secret",
-      "title": {
-        "pt-BR": "Novidade silenciosa",
-        "en-US": "Silent update",
-        "es-ES": "Novedad silenciosa"
-      },
-      "message": {
-        "pt-BR": "Essa notificacao so aparece no menu do sininho com o pontinho vermelho.",
-        "en-US": "This notification only shows in the bell menu with the red dot.",
-        "es-ES": "Esta notificacion solo aparece en el menu con el punto rojo."
-      },
-      "date": "2026-11-27",
-      "actionType": "mod",
-      "actionValue": "741520"
-    },
-    {
-      "id": "secreta_teste_016511",
-      "mode": "secret",
-      "title": {
-        "pt-BR": "Novidade silenciosa",
-        "en-US": "Silent update",
-        "es-ES": "Novedad silenciosa"
-      },
-      "message": {
-        "pt-BR": "Essa notificacao so aparece no menu do sininho com o pontinho vermelho.",
-        "en-US": "This notification only shows in the bell menu with the red dot.",
-        "es-ES": "Esta notificacion solo aparece en el menu con el punto rojo."
-      },
-      "date": "2026-11-27",
-      "actionType": "mod",
-      "actionValue": "741520"
-    },
-    {
-      "id": "secreta_teste_01144651",
-      "mode": "secret",
-      "title": {
-        "pt-BR": "Novidade silenciosa",
-        "en-US": "Silent update",
-        "es-ES": "Novedad silenciosa"
-      },
-      "message": {
-        "pt-BR": "Essa notificacao so aparece no menu do sininho com o pontinho vermelho.",
-        "en-US": "This notification only shows in the bell menu with the red dot.",
-        "es-ES": "Esta notificacion solo aparece en el menu con el punto rojo."
-      },
-      "date": "2026-11-27",
-      "actionType": "mod",
-      "actionValue": "741520"
-    },
-    {
-      "id": "alerta_teste_01",
-      "mode": "alert",
-      "title": {
-        "pt-BR": "Aviso do ModHub",
-        "en-US": "ModHub Notice",
-        "es-ES": "Aviso de ModHub"
-      },
-      "message": {
-        "pt-BR": "Esse modo alerta abre um popup quando entra na tela inicial.",
-        "en-US": "Alert mode opens a popup on the home screen.",
-        "es-ES": "El modo alerta abre una ventana emergente al inicio."
-      },
-      "date": "2026-11-27",
-      "actionType": "url",
-      "actionValue": "https://github.com/TwGusta/modhub"
     }
   ]
 }
