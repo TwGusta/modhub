@@ -2,8 +2,8 @@
   "notifications":
 [
   {
-      "id": "secreta_teste_011117",
-      "mode": "secret",
+      "id": "modnovo",
+      "mode": "alert",
       "title": {
         "pt-BR": "Novidade silenciosa",
         "en-US": "Silent update",
