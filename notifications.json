@@ -2,12 +2,12 @@
   "notifications":
 [
     {
-      "id": "NovoMod",
+      "id": "NovoMod11",
       "mode": "secret",
       "title": {
-        "pt-BR": "Novidade silenciosa",
-        "en-US": "Silent update",
-        "es-ES": "Novedad silenciosa"
+        "pt-BR": "Novidade silenciosa1",
+        "en-US": "Silent update1",
+        "es-ES": "Novedad silenciosa1"
       },
       "message": {
         "pt-BR": "Essa notificacao so aparece no menu do sininho com o pontinho vermelho.",
