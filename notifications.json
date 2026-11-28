@@ -1,6 +1,23 @@
 {
   "notifications":
 [
+  {
+      "id": "NovoMod1111",
+      "mode": "secret",
+      "title": {
+        "pt-BR": "Novo Mod a Caminho",
+        "en-US": "New mod is coming",
+        "es-ES": "Nuevo Mod a Camino"
+      },
+      "message": {
+        "pt-BR": "O mod Vs Allan Lançou, veja ele agora mesmo",
+        "en-US": "This notification only shows in the bell menu with the red dot.",
+        "es-ES": "Esta notificacion solo aparece en el menu con el punto rojo."
+      },
+      "date": "2026-11-28",
+      "actionType": "mod",
+      "actionValue": "745828"
+    },
     {
       "id": "NovoMod11",
       "mode": "secret",
