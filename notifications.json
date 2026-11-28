@@ -1,7 +1,24 @@
 {
   "notifications":
 [
-  {
+    {
+      "id": "NovoMod",
+      "mode": "secret",
+      "title": {
+        "pt-BR": "Novidade silenciosa",
+        "en-US": "Silent update",
+        "es-ES": "Novedad silenciosa"
+      },
+      "message": {
+        "pt-BR": "Essa notificacao so aparece no menu do sininho com o pontinho vermelho.",
+        "en-US": "This notification only shows in the bell menu with the red dot.",
+        "es-ES": "Esta notificacion solo aparece en el menu con el punto rojo."
+      },
+      "date": "2026-11-28",
+      "actionType": "mod",
+      "actionValue": "653229"
+    },
+    {
       "id": "modnovo",
       "mode": "alert",
       "title": {
