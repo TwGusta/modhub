@@ -1,0 +1,21 @@
+{
+  "notifications": [
+    {
+      "id": "alerta_teste_01",
+      "mode": "alert",
+      "title": {
+        "pt-BR": "Aviso do ModHub",
+        "en-US": "ModHub Notice",
+        "es-ES": "Aviso de ModHub"
+      },
+      "message": {
+        "pt-BR": "Esse modo alerta abre um popup quando entra na tela inicial.",
+        "en-US": "Alert mode opens a popup on the home screen.",
+        "es-ES": "El modo alerta abre una ventana emergente al inicio."
+      },
+      "date": "2026-11-27",
+      "actionType": "url",
+      "actionValue": "https://github.com/TwGusta/modhub"
+    }
+  ]
+}
