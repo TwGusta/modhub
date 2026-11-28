@@ -3,7 +3,7 @@
 [
   {
       "id": "NovoMod1111",
-      "mode": "secret",
+      "mode": "alert",
       "title": {
         "pt-BR": "Novo Mod a Caminho",
         "en-US": "New mod is coming",
