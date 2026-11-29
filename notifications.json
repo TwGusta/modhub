@@ -1,6 +1,21 @@
 {
   "notifications": [
     {
+      "id": "notif-2026-11-28-3",
+      "mode": "secret",
+      "title": {
+        "pt-BR": "Novo update a caminho",
+        "en-US": "Novo update a caminho",
+        "es-ES": "Novo update a caminho"
+      },
+      "message": {
+        "pt-BR": "O Modhub logo ira se adaptar as novas versoes do fnf logo logo",
+        "en-US": "O Modhub logo ira se adaptar as novas versoes do fnf logo logo",
+        "es-ES": "O Modhub logo ira se adaptar as novas versoes do fnf logo logo"
+      },
+      "date": "2026-11-28"
+    },
+    {
       "id": "aviso-2026-11-28",
       "mode": "alert",
       "title": {
