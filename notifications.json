@@ -1,20 +1,3 @@
 {
-  "notifications": [
-    {
-      "id": "aviso-2026-12-07",
-      "mode": "alert",
-      "title": {
-        "pt-BR": "Novo tutorial do youtube",
-        "en-US": "Novo tutorial do youtube",
-        "es-ES": "Novo tutorial do youtube"
-      },
-      "message": {
-        "pt-BR": "Veja o novo video",
-        "en-US": "Veja o novo video",
-        "es-ES": "Veja o novo video"
-      },
-      "date": "2026-12-07",
-      "image": "https://raw.githubusercontent.com/TwGusta/modhub/main/notifications_images/aviso-2026-12-07.png"
-    }
-  ]
+  "notifications": []
 }
