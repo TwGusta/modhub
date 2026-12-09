@@ -1,3 +1,23 @@
 {
-  "notifications": []
+  "notifications": [
+    {
+      "id": "notif-2026-12-09-1",
+      "mode": "alert",
+      "title": {
+        "pt-BR": "Por Favor Atualizem",
+        "en-US": "Please update",
+        "es-ES": "Por favor, actualiza"
+      },
+      "message": {
+        "pt-BR": "Se voce esta na versao 1.1.0 ou 1.1.1 atualizem manualmente para a versao 1.1.2, pois nestas versoes o update automatico esta quebrado. Se voce estiver na versao 1.1.2 ignore esta mensagem, voce pode ver sua versao no menu lateral.\nObrigado.",
+        "en-US": "If you are using version 1.1.0 or 1.1.1, please update manually to version 1.1.2, as the automatic update feature is broken in those versions. If you are already on version 1.1.2, you can ignore this message; you can check your current version in the side menu.\nThank you.",
+        "es-ES": "Si estás en la versión 1.1.0 o 1.1.1, actualiza manualmente a la versión 1.1.2, ya que en estas versiones la actualización automática no funciona. Si ya tienes la versión 1.1.2, ignora este mensaje; puedes consultar tu versión en el menú lateral.\nGracias."
+      },
+      "date": "2026-12-09",
+      "actionType": "url",
+      "actionValue": "https://gamebanana.com/mods/741520",
+      "image": "https://raw.githubusercontent.com/TwGusta/modhub/main/notifications_images/notif-2026-12-09-1.png",
+      "remove": true
+    }
+  ]
 }
