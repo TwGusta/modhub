@@ -8,7 +8,8 @@
         "en-US": "Local and online multiplayer extension for Friday Night Funkin' Vslice",
         "es-ES": "Extensión de multijugador local y en línea para Friday Night Funkin' Vslice"
       },
-      "cover": "multiplayer.png"
+      "cover": "multiplayer.png",
+      "logo": "multiplayer.png"
     }
   ]
 }
