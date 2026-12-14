@@ -4,9 +4,9 @@
       "id": 683550,
       "name": "FNF Multiplayer",
       "description": {
-        "pt-BR": "Extensão de multiplayer local e online para Friday Night Funkin' Vslice & ModHub",
-        "en-US": "Local and online multiplayer extension for Friday Night Funkin' Vslice & ModHub",
-        "es-ES": "Extensión de multijugador local y en línea para Friday Night Funkin' Vslice & ModHub"
+        "pt-BR": "Extensão de multiplayer local e online para Friday Night Funkin' Vslice",
+        "en-US": "Local and online multiplayer extension for Friday Night Funkin' Vslice",
+        "es-ES": "Extensión de multijugador local y en línea para Friday Night Funkin' Vslice"
       },
       "cover": "multiplayer.png"
     }
