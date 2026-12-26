@@ -14,7 +14,8 @@
         "es-ES": "Hola a todos. Muchas gracias por pasar este día con ModHub; ¡les deseamos a todos una excelente Navidad! ¡Felices fiestas!"
       },
       "date": "2026-12-25",
-      "image": "https://raw.githubusercontent.com/TwGusta/modhub/main/notifications_images/notif-2026-12-25-1.png"
+      "image": "https://raw.githubusercontent.com/TwGusta/modhub/main/notifications_images/notif-2026-12-25-1.png",
+      "active": false
     }
   ]
 }
